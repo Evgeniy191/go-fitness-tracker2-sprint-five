@@ -12,6 +12,7 @@ import (
 )
 
 type Training struct {
+	// TODO: добавить поля
 	Steps        int
 	TrainingType string
 	Duration     time.Duration
@@ -19,6 +20,7 @@ type Training struct {
 }
 
 func (t *Training) Parse(datastring string) (err error) {
+	// TODO: реализовать функцию
 	// Разделяем строку по запятой
 	parts := strings.Split(datastring, ",")
 	if len(parts) != 3 {
@@ -55,6 +57,7 @@ func (t *Training) Parse(datastring string) (err error) {
 }
 
 func (t Training) ActionInfo() (string, error) {
+	// TODO: реализовать функцию
 	distance := spentenergy.Distance(t.Steps, t.Height)
 	speed := spentenergy.MeanSpeed(t.Steps, t.Height, t.Duration)
 	var calories float64

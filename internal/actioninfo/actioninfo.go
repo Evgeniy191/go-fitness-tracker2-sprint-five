@@ -5,11 +5,13 @@ import (
 )
 
 type DataParser interface {
+	// TODO: добавить методы
 	Parse(datastring string) error
 	ActionInfo() (string, error)
 }
 
 func Info(dataset []string, d DataParser) {
+	// TODO: реализовать функцию
 	for _, data := range dataset {
 		err := d.Parse(data)
 		if err != nil {
